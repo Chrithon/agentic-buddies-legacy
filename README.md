@@ -27,7 +27,7 @@ AgenticBuddies 全套源代码（适用于 Mineflayer），由四个模块组成
 6. 采用阻塞式编排，未实现流式输出（同期育碧 Teammates 通过流式传输把响应从约 3s 压到 1.5s）。
 
 ## 许可证
-MIT
+MITNC-1.1
 
 ## 接下来做什么？
 v1 是论文期产物，已冻结；v2 参考 DeepSeek Harness 与 Cordis 思想重构，见 v2 仓库（待发布）。
