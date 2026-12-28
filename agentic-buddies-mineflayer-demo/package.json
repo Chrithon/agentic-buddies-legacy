@@ -8,7 +8,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MITNC-1.1",
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1",
